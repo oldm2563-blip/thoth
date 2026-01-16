@@ -1,8 +1,7 @@
 <?php
 namespace app\core;
 
-require __DIR__ . '/../controllers/StudentController.php';
-require __DIR__ . '/../controllers/Auth.php';
+
 
 class Router
 {
@@ -16,6 +15,7 @@ class Router
     }
     public function route($routes)
     {
+
         if (array_key_exists($this->methode . " " . $this->uri, $routes)) {
             $route = $routes[$this->methode . " " . $this->uri];
             $controllerName = $route[0];
