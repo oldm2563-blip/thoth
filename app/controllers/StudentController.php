@@ -50,9 +50,16 @@
 
 
         public function add(){
+            $check = new Student();
+            $found = $check->exist($_POST);
+            if($found > 0){
+                $this->redirect('/register');
+            }
+            else{
             $add = new Student();
             $add->create($_POST['name'], $_POST['email'], $_POST['password']);
             $this->redirect('/login');
+            }
         }
 
         public function enroll(){
