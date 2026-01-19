@@ -35,5 +35,5 @@ class Router
         http_response_code($code);
         echo "page not Found";
     }
-    //extract
+    
 }

@@ -1,0 +1,16 @@
+{
+    "name": "oldman7979/thoth",
+    "autoload": {
+        "psr-4": {
+        "app\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "oldman",
+            "email": "oldm2563@email.com"
+        }
+    ],
+    "require": {}
+}
+ 
